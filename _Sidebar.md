@@ -1,3 +1,3 @@
-[[Installation]]
-[[Usage]]
-[[Backups]]
+* [[Installation]]
+* [[Usage]]
+* [[Backups]]
