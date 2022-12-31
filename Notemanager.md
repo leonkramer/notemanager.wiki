@@ -1,4 +1,4 @@
-* [[Download]]
-* [[Installation]]
-* [[Usage]]
-* [[Backups]]
+* [[1. Download]]
+* [[2. Installation]]
+* [[3. Usage]]
+* [[4. Backups]]
