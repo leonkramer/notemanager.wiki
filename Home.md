@@ -1,1 +1,1 @@
-test
+* [[Installation|1. Installation]]
