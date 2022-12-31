@@ -1,3 +1,4 @@
+* [[Download]]
 * [[Installation]]
 * [[Usage]]
 * [[Backups]]
